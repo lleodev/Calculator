@@ -61,7 +61,7 @@
             this.btn1.TabIndex = 0;
             this.btn1.Text = "1";
             this.btn1.UseVisualStyleBackColor = false;
-            this.btn1.Click += new System.EventHandler(this.btn1_Click);
+            this.btn1.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // lbresult
             // 
@@ -73,7 +73,6 @@
             this.lbresult.Size = new System.Drawing.Size(0, 39);
             this.lbresult.TabIndex = 1;
             this.lbresult.TextChanged += new System.EventHandler(this.lbresult_TextChanged);
-            this.lbresult.Click += new System.EventHandler(this.label1_Click);
             // 
             // btn2
             // 
@@ -87,7 +86,7 @@
             this.btn2.TabIndex = 0;
             this.btn2.Text = "2";
             this.btn2.UseVisualStyleBackColor = false;
-            this.btn2.Click += new System.EventHandler(this.btn2_Click);
+            this.btn2.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn3
             // 
@@ -101,7 +100,7 @@
             this.btn3.TabIndex = 0;
             this.btn3.Text = "3";
             this.btn3.UseVisualStyleBackColor = false;
-            this.btn3.Click += new System.EventHandler(this.btn3_Click);
+            this.btn3.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn4
             // 
@@ -115,7 +114,7 @@
             this.btn4.TabIndex = 0;
             this.btn4.Text = "4";
             this.btn4.UseVisualStyleBackColor = false;
-            this.btn4.Click += new System.EventHandler(this.btn4_Click);
+            this.btn4.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn5
             // 
@@ -129,7 +128,7 @@
             this.btn5.TabIndex = 0;
             this.btn5.Text = "5";
             this.btn5.UseVisualStyleBackColor = false;
-            this.btn5.Click += new System.EventHandler(this.btn5_Click);
+            this.btn5.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn6
             // 
@@ -143,7 +142,7 @@
             this.btn6.TabIndex = 0;
             this.btn6.Text = "6";
             this.btn6.UseVisualStyleBackColor = false;
-            this.btn6.Click += new System.EventHandler(this.btn6_Click);
+            this.btn6.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn7
             // 
@@ -157,7 +156,7 @@
             this.btn7.TabIndex = 0;
             this.btn7.Text = "7";
             this.btn7.UseVisualStyleBackColor = false;
-            this.btn7.Click += new System.EventHandler(this.btn7_Click);
+            this.btn7.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn8
             // 
@@ -171,7 +170,7 @@
             this.btn8.TabIndex = 0;
             this.btn8.Text = "8";
             this.btn8.UseVisualStyleBackColor = false;
-            this.btn8.Click += new System.EventHandler(this.btn8_Click);
+            this.btn8.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btn9
             // 
@@ -185,7 +184,7 @@
             this.btn9.TabIndex = 0;
             this.btn9.Text = "9";
             this.btn9.UseVisualStyleBackColor = false;
-            this.btn9.Click += new System.EventHandler(this.btn9_Click);
+            this.btn9.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btndel
             // 
@@ -217,7 +216,7 @@
             this.btnplus.TabIndex = 0;
             this.btnplus.Text = "+";
             this.btnplus.UseVisualStyleBackColor = false;
-            this.btnplus.Click += new System.EventHandler(this.btnplus_Click);
+            this.btnplus.Click += new System.EventHandler(this.BtnOperation_Click);
             // 
             // btnminus
             // 
@@ -233,7 +232,7 @@
             this.btnminus.TabIndex = 0;
             this.btnminus.Text = "-";
             this.btnminus.UseVisualStyleBackColor = false;
-            this.btnminus.Click += new System.EventHandler(this.btnminus_Click);
+            this.btnminus.Click += new System.EventHandler(this.BtnOperation_Click);
             // 
             // btndiv
             // 
@@ -247,7 +246,7 @@
             this.btndiv.TabIndex = 0;
             this.btndiv.Text = "/";
             this.btndiv.UseVisualStyleBackColor = false;
-            this.btndiv.Click += new System.EventHandler(this.btndiv_Click);
+            this.btndiv.Click += new System.EventHandler(this.BtnOperation_Click);
             // 
             // btn0
             // 
@@ -261,7 +260,7 @@
             this.btn0.TabIndex = 0;
             this.btn0.Text = "0";
             this.btn0.UseVisualStyleBackColor = false;
-            this.btn0.Click += new System.EventHandler(this.btn0_Click);
+            this.btn0.Click += new System.EventHandler(this.BtnNumber_Click);
             // 
             // btntimes
             // 
@@ -275,7 +274,7 @@
             this.btntimes.TabIndex = 0;
             this.btntimes.Text = "x";
             this.btntimes.UseVisualStyleBackColor = false;
-            this.btntimes.Click += new System.EventHandler(this.btntimes_Click);
+            this.btntimes.Click += new System.EventHandler(this.BtnOperation_Click);
             // 
             // btnigual
             // 
@@ -341,7 +340,6 @@
             this.Controls.Add(this.btn1);
             this.Name = "Form1";
             this.Text = "Form1";
-            this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

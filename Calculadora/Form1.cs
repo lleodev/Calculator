@@ -22,59 +22,21 @@ namespace Calculadora
             InitializeComponent();
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void BtnNumber_Click(object sender, EventArgs e)
         {
-        }
+            Button button = (Button)sender;
+            numbers[index] = numbers[index] * 10 + int.Parse(button.Text);
+            lbresult.Text += button.Text;
+        } 
 
-        private void label1_Click(object sender, EventArgs e)
+        private void BtnOperation_Click(object sender, EventArgs e)
         {
-
-        }
-
-        private void btn1_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 1;
-            lbresult.Text += "1";
-        }
-        private void btn2_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 2;
-            lbresult.Text += "2";
-        }
-        private void btn3_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 3;
-            lbresult.Text += "3";
-        }
-        private void btn4_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 4;
-            lbresult.Text += "4";
-        }
-        private void btn5_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 5;
-            lbresult.Text += "5";
-        }
-        private void btn6_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 6;
-            lbresult.Text += "6";
-        }
-        private void btn7_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 7;
-            lbresult.Text += "7";
-        }
-        private void btn8_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 8;
-            lbresult.Text += "8";
-        }
-        private void btn9_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 9;
-            lbresult.Text += "9";
+            Button button = (Button)sender;
+            if (lbresult.Text.EndsWith(button.Text))
+                return;
+            lbresult.Text += button.Text;
+            operations.Add(char.Parse(button.Text));
+            index++;
         }
 
         private void lbresult_TextChanged(object sender, EventArgs e)
@@ -124,15 +86,6 @@ namespace Calculadora
             result = 0;
         }
 
-        private void btnplus_Click(object sender, EventArgs e)
-        {
-            if (lbresult.Text.EndsWith("+"))
-                return;
-            lbresult.Text += "+";
-            operations.Add('+');
-            index++;
-        }
-
         private void btndel_Click(object sender, EventArgs e)
         {
             if (lbresult.Text.Length > 0)
@@ -143,40 +96,5 @@ namespace Calculadora
             if (lbresult.Text == "" || lbresult.Text == " ")
                 lbpreview.Text = "0";
         }
-
-        private void btn0_Click(object sender, EventArgs e)
-        {
-            numbers[index] = numbers[index] * 10 + 0;
-            lbresult.Text += "0";
-        }
-
-        private void btnminus_Click(object sender, EventArgs e)
-        {
-            if (lbresult.Text.EndsWith("-"))
-                return;
-            lbresult.Text += "-";
-            operations.Add('-');
-            index++;
-        }
-
-        private void btndiv_Click(object sender, EventArgs e)
-        {
-            if (lbresult.Text.EndsWith("/"))
-                return;
-            lbresult.Text += "/";
-            operations.Add('/');
-            index++;
-        }
-        
-        private void btntimes_Click(object sender, EventArgs e)
-        {
-            if (lbresult.Text.EndsWith("x"))
-                return;
-            lbresult.Text += "x";
-            operations.Add('*');
-            index++;
-        }
-
-
     }
 }
